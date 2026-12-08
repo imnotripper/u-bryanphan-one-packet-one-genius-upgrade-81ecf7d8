@@ -1,0 +1,19 @@
+ONE PACKET — candidates (duel vs brief: chef-plausible + vivid sensory + one precise sentence + fresh past egg/cheese/chili-oil; field's likely angle is an ingredient addition, so freshness favours a technique)
+
+C1 (178 chars, WINNER): Toast the dry noodle block in the empty pot until it smells of fresh-baked bread, then cook it there — the broth turns nutty and roasted, like the noodles were baked, not boiled.
+
+C2 (158 chars): Simmer a parmesan rind in the broth for the last three minutes until it melts away, leaving a savoury, almost meaty depth the flavour sachet could never fake.
+
+C3 (155 chars): Shock the cooked noodles in ice water for ten seconds, then drop them back into the hot broth — the bite turns springy and slick, like fresh ramen noodles.
+
+C4 (155 chars): Fry the seasoning powder in hot oil with smashed garlic until it crackles, then build the broth on it — the soup turns glossy, smoky, and ten times deeper.
+
+C5 (163 chars): Char scallions in the empty pot until blackened at the edges, then pour the water over them — the broth picks up a smoky depth that tastes like hours of simmering.
+
+C6 (150 chars): Whisk a spoon of tahini into the finished broth until it turns silky and pale gold, then a dash of black vinegar — creamy, nutty, bright, all at once.
+
+C7 (159 chars): Brown a knob of butter with a splash of soy until it smells like toasted hazelnuts, then drizzle it over the bowl — rich, glossy, gone before the noodles cool.
+
+C8 (156 chars): Fry the noodle cake in oil until its edges crisp and blister, then drown it in broth — crackling crunch on top, silky noodles below, one bowl, two textures.
+
+DUEL (internal, order-swapped reasoning): C1 beats C2 (a noodle-specific transformation vs a known Italian soup trick), C3 (aroma + taste + broth change vs texture-only), C4 (toasting the block is more surprising than blooming spices, and sits further from chili-oil territory), C5 (changes noodle and broth vs charring one aromatic), C6/C7 (a technique, not an ingredient addition), C8 (improves the whole bowl vs one texture contrast). Improvement edit after the win: "smells like fresh bread" → "smells of fresh-baked bread" (tighter, same image, 178 chars).
